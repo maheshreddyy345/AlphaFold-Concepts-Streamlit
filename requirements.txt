@@ -1,0 +1,7 @@
+streamlit==1.45.0
+biopython
+numpy
+matplotlib
+stmol
+py3Dmol
+ipython_genutils
